@@ -84,3 +84,5 @@ build/
 *.pdb
 *.obj
 *.ilk
+# Visual Studio temporary files
+.vs/
